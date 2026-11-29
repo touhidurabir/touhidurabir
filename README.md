@@ -14,6 +14,13 @@ $ status
 open to senior, lead and full-stack roles · remote · full-time or contract
 ```
 
+### building
+
+**[Visor](https://getvisor.dev/)**, a free, open-source menu-bar and tray app for supervisord
+on macOS and Linux. Watch and restart processes, follow logs, edit configs safely, manage
+servers over SSH, and let AI tools in through MCP. v1.0.0 is out.
+[getvisor.dev](https://getvisor.dev/) · [source](https://github.com/touhidurabir/visor)
+
 ### highlights
 
 - [Top 10 all-time contributor](https://github.com/pkp/ojs/graphs/contributors?all=1) to
