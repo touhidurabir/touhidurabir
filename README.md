@@ -16,9 +16,16 @@ open to senior, lead and full-stack roles · remote · full-time or contract
 
 ### building
 
-**[Visor](https://getvisor.dev/)**, a free, open-source menu-bar and tray app for supervisord
-on macOS and Linux. Watch and restart processes, follow logs, edit configs safely, manage
-servers over SSH, and let AI tools in through MCP. v1.0.0 is out.
+<a href="https://getvisor.dev/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/visor-dark.png">
+    <img alt="Visor, supervisord right in your menu bar: the Visor dashboard with the menu-bar popover in front, showing two failing processes under Needs attention" src="./profile/visor-light.png">
+  </picture>
+</a>
+
+**[Visor](https://getvisor.dev/)** is a free, open-source menu-bar and tray app for supervisord
+on macOS and Linux, built in Go. Watch and restart processes, follow logs, edit configs
+safely, manage servers over SSH, and let AI tools in through MCP. v1.0.0 is out.
 [getvisor.dev](https://getvisor.dev/) · [source](https://github.com/touhidurabir/visor)
 
 ### highlights
